@@ -10,7 +10,12 @@
   align-content: flex-end;
   justify-content: center;
 }
-
+.bg_light {
+  background: var(--bg-light);
+}
+.bg_dark {
+  background: var(--bg-dark);
+}
 .content_area {
   width: 100%;
   min-height: 100vh;
